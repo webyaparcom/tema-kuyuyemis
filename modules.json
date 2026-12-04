@@ -1504,7 +1504,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "36px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "veri": {
@@ -1758,7 +1759,7 @@
       "name": "Değer Genişleyen — üzerine gelince açılan dikey paneller",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -2131,7 +2132,7 @@
       "name": "Yorum Mektup — çizgili kâğıtta imzalı teşekkür mektupları",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2904,7 +2905,7 @@
       "local": "body",
       "desing": {
         "img": "gida-hasat.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Taze Ekmek",
@@ -3104,6 +3105,22 @@
           "tr": "İletişim bilgisi henüz eklenmedi.",
           "en": "Contact details have not been added yet.",
           "ar": "لم تتم إضافة بيانات الاتصال بعد."
+        },
+        "stil": "ikon-serit",
+        "callText": {
+          "tr": "Pzt–Paz 06:00 – 20:00",
+          "en": "Mon–Sun 06:00 – 20:00",
+          "ar": "الاثنين–الأحد 06:00 – 20:00"
+        },
+        "waMessage": {
+          "tr": "Merhaba, Taze Ekmek ile iletişime geçmek istiyorum.",
+          "en": "Hello, I would like to get in touch with Taze Ekmek.",
+          "ar": "مرحبًا، أودّ التواصل مع Taze Ekmek."
+        },
+        "mailText": {
+          "tr": "Sipariş ve ürün soruları için",
+          "en": "For orders and product questions",
+          "ar": "للطلبات وأسئلة المنتجات"
         }
       },
       "data": [],
@@ -3134,7 +3151,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Sipariş notunuzu bırakın; en kısa sürede dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Leave your order note; we reply as soon as we can. No data is stored on this demo site.",
+          "ar": "اترك ملاحظة الطلب وسنردّ في أقرب وقت. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420230104",
